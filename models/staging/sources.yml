@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw_movebank
+    database: movebank_db
+    schema: raw_movebank
+    tables:
+      - name: raw_study
+      - name: raw_individuals
+      - name: raw_deployments
+      - name: raw_tags
+      - name: raw_events
